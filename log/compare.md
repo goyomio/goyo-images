@@ -58,3 +58,4 @@
 | 2026-11-30 타로 | api | 성공 | 06:03 | 약 3분 | 없음 | 달·펜타클 왕(역)·소드 8 |
 | 2026-11-30 10시 타로 릴스 | api | 성공 | 10:00:53 | 68초 | 없음 | 1회 시도로 게시, https://www.instagram.com/reel/DgWLKkkJaaq/ |
 | 2026-11-30 15시 | api | 성공 | 15:01:04 | 77초 | 없음 | 오화 도화 무음편 릴스, 1회 시도로 게시, https://www.instagram.com/reel/DgWtgpWBrXU/ |
+| 2026-11-30 | api | 성공 | 18:02 | 2분 34초 | 없음 | 캐러셀 5장, 영어 블록 자동 추가 https://www.instagram.com/p/DgXCSVKj4Fa/ |
