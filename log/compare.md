@@ -63,3 +63,4 @@
 | 2026-12-01 타로 | api | 성공 | 06:03 | 약 3분 | 없음 | 캐러셀 7장 |
 | 2026-12-01 10시 타로 릴스 | api | 성공 | 10:00 | 77초 | 없음 | https://www.instagram.com/reel/DgYv9Q1By-m/ |
 | 2026-12-01 15시 | api | 성공 | 15:00:59 | 약 1분 17초 | 없음 | 계수 무음편 쇼츠 릴스, https://www.instagram.com/reel/DgZSTWjgPkf/ |
+| 2026-12-01 18시 | api | 성공 | 18:00:57 | 약 1분 21초 | 없음 | 금 많은 사주 쇼츠 릴스, https://www.instagram.com/reel/DgZm4_iSRjA/ |
