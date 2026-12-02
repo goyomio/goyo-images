@@ -69,3 +69,4 @@
 | 2026-12-02 10시 타로 릴스 | api | 성공 | 10:01 | 약 2분 | 없음 | https://www.instagram.com/reel/DgbU1rMhgIR/ |
 | 2026-12-02 15시 | api | 성공 | 15:01 | 1분 38초 | 없음 | 무음편 쇼츠 비교편(금) 릴스, https://www.instagram.com/reel/Dgb3IcZq6cD/ |
 | 2026-12-02 | api | 성공 | 18:03 | 4분 4초 | 없음 | 예시 사주 풀이 #5 캐러셀 9장, https://www.instagram.com/p/DgcMCXhnTwA/ |
+| 2026-12-02 18:20 | api | 성공 | 18:20 | 1분 16초 | 없음 | 예시 사주 풀이 #5 릴스, https://www.instagram.com/reel/DgcN9wChFl-/ |
