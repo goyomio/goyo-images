@@ -80,3 +80,4 @@
 | 2026-12-04 | api | 성공 | 18:03:51 | 252초 | 없음 | 예시 사주 풀이 #6 캐러셀, https://www.instagram.com/p/DghVpPUmsGM/ |
 | 2026-12-04 18:20 | api | 성공 | 18:20:53 | 76초 | 없음 | 예시 사주 풀이 #6 릴스, https://www.instagram.com/reel/DghXjsJof24/ |
 | 2026-12-05 타로 | api | 성공 | 06:03:10 | 208초 | 없음 | 컵 4·완드 4·컵 6, https://www.instagram.com/p/Dgin9u2jFQM/ |
+| 2026-12-05 10시 타로 릴스 | api | 성공 | 10:01 | 1분 57초 | 없음 | https://www.instagram.com/reel/DgjDNYovTQr/ |
