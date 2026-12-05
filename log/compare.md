@@ -84,3 +84,4 @@
 | 2026-12-05 15시 | api | 성공 | 15:00:59 | 76초 | 없음 | 무음편 쇼츠 토, https://www.instagram.com/reel/DgjleNKT2Lo/ |
 | 2026-12-05 | api | 성공 | 18:01:16 | 76초 | 없음 | 아침형 저녁형 쇼츠 릴스, https://www.instagram.com/reel/Dgj6D-lNJqh/ |
 | 2026-12-05 21시 | api | 성공 | 21:00:56 | 77초 | 없음 | 귀인04 천덕월덕 릴스, 영어 블록 자동 추가 |
+| 2026-12-06 타로 | api | 성공 | 06:02:59 | 약 3분 | 없음 | 컵8 역·펜타클2·태양, https://www.instagram.com/p/DglMvLJgN6O/ |
