@@ -88,3 +88,4 @@
 | 2026-12-06 10시 타로 릴스 | api | 성공 | 10:00:54 | 77초 | 없음 | https://www.instagram.com/reel/Dgln7ZegbNa/ |
 | 2026-12-06 13시 | api | 성공 | 13:02 | 2분 34초 | 없음 | 캐러셀 5장, 영어 블록 자동 추가 |
 | 2026-12-06 15시 | api | 성공 | 15:00:57 | 76초 | 없음 | 무음편 쇼츠 금 릴스, https://www.instagram.com/reel/DgmKRLTps2E/ |
+| 2026-12-06 18시 | api | 성공 | 18:03:33 | 3분 54초 | 없음 | 예시 사주 풀이 #7 캐러셀 9장, https://www.instagram.com/p/DgmfM3BDQP2/ |
