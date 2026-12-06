@@ -90,4 +90,4 @@
 | 2026-12-06 15시 | api | 성공 | 15:00:57 | 76초 | 없음 | 무음편 쇼츠 금 릴스, https://www.instagram.com/reel/DgmKRLTps2E/ |
 | 2026-12-06 18시 | api | 성공 | 18:03:33 | 3분 54초 | 없음 | 예시 사주 풀이 #7 캐러셀 9장, https://www.instagram.com/p/DgmfM3BDQP2/ |
 | 2026-12-06 18:20 | api | 성공 | 18:20:52 | 74초 | 없음 | 예시 사주 풀이 #7 릴스, https://www.instagram.com/reel/DgmhJUmK5bs/ |
-| 2026-12-07 타로 | api | 성공 | 06:03 | 약 3분 | 없음 | 캐러셀 7장 |
+| 2026-12-07 타로 | api | 성공 | 06:03:02 | 약 3분 | 없음 | 오늘의 타로 캐러셀 7장, https://www.instagram.com/p/DgnxicGHzxa/ |
