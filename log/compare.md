@@ -96,3 +96,4 @@
 | 2026-12-08 타로 | api | 성공 | 06:02:56 | 약 3분 | 없음 | 오늘의 타로 캐러셀 7장, https://www.instagram.com/p/DgqWUshjXTp/ |
 | 2026-12-08 10시 타로 릴스 | api | 성공 | 10:01 | 88초 | 없음 | https://www.instagram.com/reel/DgqxkLkp91e/ |
 | 2026-12-08 | api | 성공 | 18:00:59 | 79초 | 없음 | 릴스 오방색(좋아하는 색) https://www.instagram.com/reel/DgrodePObCj/ |
+| 2026-12-08 21시 | api | 성공 | 21:01:29 | 1분 51초 | 없음 | 살05 괴강 릴스, 영어 블록 자동 추가 |
