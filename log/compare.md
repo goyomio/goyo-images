@@ -102,3 +102,4 @@
 | 2026-12-09 13시 | api | 성공 | 13:03:51 | 약 4분 13초 | 없음 | 그림 읽기 특별판 모네 〈수련〉 캐러셀 10장, 영어 블록 추가(캡션 2200자 제한에 맞춰 요약) https://www.instagram.com/p/DgtrSgijGZl/ |
 | 2026-12-09 | api | 성공 | 18:07 | 약 4분(첫 시도 18:00 실행이 세션 시간제한으로 게시 전 중단, 18:03 재시도) | 없음 | 예시 사주 풀이 #8 캐러셀 https://www.instagram.com/p/DguOBxJjTsd/ |
 | 2026-12-09 18:20 | api | 성공 | 18:20:55 | 1분 17초 | 없음 | 예시 사주 풀이 #8 릴스, 1회 성공 https://www.instagram.com/reel/DguPiK0Kpa-/ |
+| 2026-12-10 타로 | api | 성공 | 06:02:57 | 약 3분 | 없음 | 오늘의 타로 캐러셀, 1회 성공 https://www.instagram.com/p/Dgvf6bLCdb9/ |
