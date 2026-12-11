@@ -108,3 +108,4 @@
 | 2026-12-11 타로 | api | 성공 | 06:03 | 197초 | 아니오 | 캐러셀 7장 |
 | 2026-12-11 10시 타로 릴스 | api | 성공 | 10:01:35 | 약 2분 | 없음 | reel id 17920393008545918, https://www.instagram.com/reel/Dgyf_F1qMDn/ |
 | 2026-12-11 13시 | api | 성공 | 13:02 | 약 2분 40초 | 없음 | 캐러셀 5장, 영어 블록 자동 추가 후 게시 https://www.instagram.com/p/Dgy0r2BjQ8C/ |
+| 2026-12-11 | api | 성공 | 18:04 | 약 4분 20초 | 없음 | 캐러셀 10장, 예시 사주 풀이 #9 https://www.instagram.com/p/DgzXPsclAkb/ |
