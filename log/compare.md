@@ -110,3 +110,4 @@
 | 2026-12-11 13시 | api | 성공 | 13:02 | 약 2분 40초 | 없음 | 캐러셀 5장, 영어 블록 자동 추가 후 게시 https://www.instagram.com/p/Dgy0r2BjQ8C/ |
 | 2026-12-11 | api | 성공 | 18:04 | 약 4분 20초 | 없음 | 캐러셀 10장, 예시 사주 풀이 #9 https://www.instagram.com/p/DgzXPsclAkb/ |
 | 2026-12-11 18:20 | api | 성공 | 18:21 | 약 1분 15초 | 없음 | 릴스, 예시 사주 풀이 #9 reel id 17972572139973781 https://www.instagram.com/reel/DgzZIqaou7C/ |
+| 2026-12-12 타로 | api | 성공 | 06:03 | 약 3분 20초 | 없음 | 캐러셀 7장, 컵 6·컵 왕·절제 거꾸로 https://www.instagram.com/p/Dg0phLMD1Pz/ |
