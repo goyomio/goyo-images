@@ -112,3 +112,4 @@
 | 2026-12-11 18:20 | api | 성공 | 18:21 | 약 1분 15초 | 없음 | 릴스, 예시 사주 풀이 #9 reel id 17972572139973781 https://www.instagram.com/reel/DgzZIqaou7C/ |
 | 2026-12-12 타로 | api | 성공 | 06:03 | 약 3분 20초 | 없음 | 캐러셀 7장, 컵 6·컵 왕·절제 거꾸로 https://www.instagram.com/p/Dg0phLMD1Pz/ |
 | 2026-12-12 10시 타로 릴스 | api | 성공 | 10:00:49 | 63초 | 없음 | 한 번에 게시, permalink https://www.instagram.com/reel/Dg1EtMMhx7Z/ |
+| 2026-12-12 | api | 성공 | 18:00:55 | 74초 | 없음 | 릴스, 목 많은 사주 https://www.instagram.com/reel/Dg17otLP-Ut/ |
