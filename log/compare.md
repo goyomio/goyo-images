@@ -116,3 +116,4 @@
 | 2026-12-12 21시 | api | 성공 | 21:00:54 | 77초 | 없음 | 백호(신살 11회) 릴스, 영어 블록 자동 추가 |
 | 2026-12-13 타로 | api | 성공 | 06:03:00 | 약 3분 | 없음 | 한 번에 게시, permalink https://www.instagram.com/p/Dg3OTSUGYI5/ |
 | 2026-12-13 10시 타로 릴스 | api | 성공 | 10:00:54 | 75초 | 없음 | https://www.instagram.com/reel/Dg3pfxJSVzQ/ |
+| 2026-12-13 | api | 성공 | 18:03 | 4분 11초 | 없음 | 예시 사주 풀이 #10 캐러셀 10장, https://www.instagram.com/p/Dg4gzIfFG4S/ |
