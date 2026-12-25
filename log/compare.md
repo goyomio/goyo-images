@@ -152,3 +152,4 @@
 | 2026-12-24 10시 타로 릴스 | api | 성공 | 10:00:53 | 74초 | 없음 | https://www.instagram.com/reel/DhT-PEaJ-2C/ |
 | 2026-12-24 21시 | api | 성공 | 21:01 | 76초 | 없음 | 귀문관 릴스, 영어 블록 자동 추가 |
 | 2026-12-25 타로 | api | 성공 | 06:03:03 | 약 3분 | 없음 | https://www.instagram.com/p/DhWH2WEldbx/ |
+| 2026-12-25 10시 타로 릴스 | api | 성공 | 09:58 KST | 66초 | 없음 | 대기 명령이 10분 제한에 걸려 끊긴 뒤 시각을 다시 확인하지 않아 2분 일찍 게시됨(Claude 실수). https://www.instagram.com/reel/DhWit9osTAq/ |
