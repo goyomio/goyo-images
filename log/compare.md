@@ -154,3 +154,4 @@
 | 2026-12-25 타로 | api | 성공 | 06:03:03 | 약 3분 | 없음 | https://www.instagram.com/p/DhWH2WEldbx/ |
 | 2026-12-25 10시 타로 릴스 | api | 성공 | 09:58 KST | 66초 | 없음 | 대기 명령이 10분 제한에 걸려 끊긴 뒤 시각을 다시 확인하지 않아 2분 일찍 게시됨(Claude 실수). https://www.instagram.com/reel/DhWit9osTAq/ |
 | 2026-12-26 타로 | api | 성공 | 06:03:04 | 약 3분 | 없음 | https://www.instagram.com/p/DhYspOum1x7/ |
+| 2026-12-26 10시 타로 릴스 | api | 성공 | 10:01 | 1분 49초 | 없음 | https://www.instagram.com/reel/DhZH5W9M82o/ |
