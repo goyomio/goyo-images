@@ -157,3 +157,4 @@
 | 2026-12-26 10시 타로 릴스 | api | 성공 | 10:01 | 1분 49초 | 없음 | https://www.instagram.com/reel/DhZH5W9M82o/ |
 | 2026-12-26 | api | 성공 | 18:01:45 | 2분 8초 | 없음 | https://www.instagram.com/reel/DhZ-3fMRsnN/ |
 | 2026-12-26 21시 | api | 성공 | 21:01 | 1분 14초 | 없음 | https://www.instagram.com/reel/DhaTX2jJzMn/ (영어 블록 자동 추가) |
+| 2026-12-27 타로 | api | 성공 | 06:03 | 약 3분 | 아니오 | 캐러셀 7장 |
