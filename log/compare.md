@@ -160,3 +160,4 @@
 | 2026-12-27 타로 | api | 성공 | 06:03:02 | 약 3분 | 없음 | https://www.instagram.com/p/DhbRb-AGMcp/ |
 | 2026-12-27 10시 타로 릴스 | api | 성공 | 10:00:46 | 약 1분 4초 | 없음 | 1회 성공, https://www.instagram.com/reel/DhbsoKBvg7m/ |
 | 2026-12-27 | api | 성공 | 18:02 | 2분 32초 | 없음 | 제야의 종 캐러셀 5장, 영어 블록 자동 추가 |
+| 2026-12-28 타로 | api | 성공 | 06:02:59 | 약 3분 20초 | 없음 | 1회 성공, https://www.instagram.com/p/Dhd2OWtj-n-/ |
