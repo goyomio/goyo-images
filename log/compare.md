@@ -158,3 +158,4 @@
 | 2026-12-26 | api | 성공 | 18:01:45 | 2분 8초 | 없음 | https://www.instagram.com/reel/DhZ-3fMRsnN/ |
 | 2026-12-26 21시 | api | 성공 | 21:01 | 1분 14초 | 없음 | https://www.instagram.com/reel/DhaTX2jJzMn/ (영어 블록 자동 추가) |
 | 2026-12-27 타로 | api | 성공 | 06:03:02 | 약 3분 | 없음 | https://www.instagram.com/p/DhbRb-AGMcp/ |
+| 2026-12-27 10시 타로 릴스 | api | 성공 | 10:00:46 | 약 1분 4초 | 없음 | 1회 성공, https://www.instagram.com/reel/DhbsoKBvg7m/ |
