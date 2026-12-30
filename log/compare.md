@@ -168,3 +168,4 @@
 | 2026-12-29 21시 | api | 성공 | 21:01 | 95초 | 없음 | 소개03 신살 총정리 릴스, 영어 블록 자동 추가 |
 | 2026-12-30 타로 | api | 성공 | 06:03:04 | 약 180초 | 없음 | 1회 시도로 게시 https://www.instagram.com/p/Dhi_0sTGsOC/ |
 | 2026-12-30 10시 타로 릴스 | api | 성공 | 10:01 (KST) | 약 1분 46초 | 없음 | https://www.instagram.com/reel/DhjbE7mOQvg/ |
+| 2026-12-31 타로 | api | 성공 | 06:03:04 | 약 200초 | 없음 | 1회 시도로 게시 https://www.instagram.com/p/DhlknlSDtES/ |
