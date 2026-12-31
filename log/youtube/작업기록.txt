@@ -840,3 +840,23 @@
 2026-12-31 06:08:21  채널 확인: GOYO (UCmXTroWxrDKnjIshIu--qMQ)
 2026-12-31 06:08:24  성공 썸네일 8rXwFpgfh4I | short_thumb.jpg
 2026-12-31 06:08:24  오늘 한도 사용 226점 / 10,000 (두 채널 합산)
+2027-01-01 06:06:00  채널 확인: GOYO (UCmXTroWxrDKnjIshIu--qMQ)
+2027-01-01 06:06:02  [goyo] 쇼츠 올리기 계획 1편 | 재생목록 ['쇼츠', '수(水) 오행음악｜Water Element Music', '금(金) 오행음악｜Metal (Stone & Ore) Element Music', '토(土) 오행음악｜Earth Element Music', '화(火) 오행음악｜Fire Element Music', '목(木) 오행음악｜Wood Element Music', 'GOYO 오행음악']
+2027-01-01 06:06:05  올림 6Q3_47Kujfg | 1월 1일 오늘의 타로｜완드 6·펜타클 기사·절제｜Daily Tarot
+2027-01-01 06:06:09  AI 표시 다시 넣음 6Q3_47Kujfg | 응답 containsSyntheticMedia=True
+2027-01-01 06:06:13  확인 필요 6Q3_47Kujfg | 제목 O · 설명 O · 태그 X · 카테고리 음악 O · 언어 한국어 O · 비공개+예약 O · 아동용 아님 O · 유료 프로모션 없음 O | AI 표시 「예」 넣음(API로는 다시 읽히지 않음 — 스튜디오에서 확인) | 예약 2027-01-01T01:00:00Z | 썸네일·재생목록 「쇼츠」 넣음
+2027-01-01 06:06:13  멈춤: 확인이 맞지 않아 여기서 멈췄어요.
+2027-01-01 06:07:02  채널 확인: GOYO (UCmXTroWxrDKnjIshIu--qMQ)
+2027-01-01 06:07:04  [goyo] 쇼츠 올리기 계획 1편 | 재생목록 ['쇼츠', '수(水) 오행음악｜Water Element Music', '금(金) 오행음악｜Metal (Stone & Ore) Element Music', '토(土) 오행음악｜Earth Element Music', '화(火) 오행음악｜Fire Element Music', '목(木) 오행음악｜Wood Element Music', 'GOYO 오행음악']
+2027-01-01 06:07:04  끝: 0편 올림 | 오늘 한도 사용 121점 / 10,000 (업로드 자체는 별도 한도)
+2027-01-01 06:07:04  오늘 한도 사용 121점 / 10,000 (두 채널 합산)
+2027-01-01 06:07:04  채널 확인: GOYO (UCmXTroWxrDKnjIshIu--qMQ)
+2027-01-01 06:07:05  채널 확인: GOYO (UCmXTroWxrDKnjIshIu--qMQ)
+2027-01-01 06:07:05  [goyo] 번역 넣기: 파일 yt_tarot_loc_2027-01-01.json · 영상 1편
+2027-01-01 06:07:08  성공 6Q3_47Kujfg | 기존 번역 그대로 | 새 번역 들어감 | 한국어·예약 그대로 | 언어 2개 | 1월 1일 오늘의 타로｜완드 6·펜타클 기사·절제｜Da
+2027-01-01 06:07:09  끝: 1편 번역 넣음 | 오늘 한도 사용 183점 / 10,000
+2027-01-01 06:07:09  오늘 한도 사용 183점 / 10,000 (두 채널 합산)
+2027-01-01 06:07:09  채널 확인: GOYO (UCmXTroWxrDKnjIshIu--qMQ)
+2027-01-01 06:08:39  채널 확인: GOYO (UCmXTroWxrDKnjIshIu--qMQ)
+2027-01-01 06:08:42  성공 썸네일 6Q3_47Kujfg | short_thumb.jpg
+2027-01-01 06:08:42  오늘 한도 사용 236점 / 10,000 (두 채널 합산)
