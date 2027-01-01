@@ -173,3 +173,4 @@
 | 2026-12-31 | api | 성공 | 18:02:36 | 171초 | 없음 | 정미년 새해 캐러셀, 1회 시도로 게시 https://www.instagram.com/p/Dhm29qVG0DT/ |
 | 2027-01-01 타로 | api | 성공 | 06:02 | 약 3분 | 없음 | 캐러셀 7장 |
 | 2027-01-01 10시 타로 릴스 | api | 성공 | 10:01 KST | 약 2분 | 없음 | https://www.instagram.com/reel/DhokriVBGLb/ |
+| 2027-01-01 | api | 성공 | 18:03:12 | 214초 | 없음 | 정미년 0101 캐러셀, 1회 시도로 게시 https://www.instagram.com/p/Dhpb077DoWo/ |
