@@ -175,3 +175,4 @@
 | 2027-01-01 10시 타로 릴스 | api | 성공 | 10:01 KST | 약 2분 | 없음 | https://www.instagram.com/reel/DhokriVBGLb/ |
 | 2027-01-01 | api | 성공 | 18:03:12 | 214초 | 없음 | 정미년 0101 캐러셀, 1회 시도로 게시 https://www.instagram.com/p/Dhpb077DoWo/ |
 | 2027-01-01 18:20 | api | 성공 | 18:20:54 | 79초 | 없음 | 정미년 0101 릴스, 1회 시도로 게시 https://www.instagram.com/reel/Dhpd0JbxBpc/ |
+| 2027-01-02 타로 | api | 성공 | 06:03:07 | 약 200초 | 없음 | 컵 8 / 완드 8 거꾸로 / 컵 10, 1회 시도로 게시 https://www.instagram.com/p/DhquNsQGMxD/ |
